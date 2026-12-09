@@ -1,5 +1,5 @@
+
 import requests
-import json
 
 BASE_URL = "https://statsapi.mlb.com/api/v1"
 
@@ -17,4 +17,15 @@ response.raise_for_status()
 
 data = response.json()
 
-print(json.dumps(data, indent=4))
+roster = data["roster"]
+
+for player in roster:
+    player_id = player["person"]["id"]
+    name = player["person"]["fullName"]
+    position = player["position"]["abbreviation"]
+    jersey = player.get("jerseyNumber") or "N/A"
+    status = player["status"]["description"]
+
+    print(player_id, name, position, jersey, status)
+
+print(f"\nTotal players: {len(roster)}")
