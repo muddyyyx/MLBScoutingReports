@@ -2,7 +2,7 @@
 
 ## Overview
 
-MLB Scouting Reports is an ongoing baseball analytics and scouting project focused on evaluating Major League Baseball player performance, with an emphasis on the Los Angeles Dodgers for the initial testing phase.
+MLB Scouting Reports is an ongoing baseball analytics and scouting project focused on evaluating Major League Baseball player performance, with an emphasis on the Los Angeles Dodgers for the initial testing phase and exploration.
 
 The project utilizes Python and SQL to collect, organize, and analyze baseball statistics to support player evaluation, scouting, and baseball strategy.
 
